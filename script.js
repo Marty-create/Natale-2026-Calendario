@@ -80,6 +80,18 @@ const MAPPA_FOTO_AMICI = {
         'foto2': 'https://i.imgur.com/cQe0hkl.jpeg',
         'foto3': 'https://i.imgur.com/D31nb5S.jpeg',
         'foto4': 'https://i.imgur.com/Cg4VAnD.jpeg'
+    },
+    'dado': {
+        'foto1': 'https://i.imgur.com/PGdCbjW.jpeg',
+        'foto2': 'https://i.imgur.com/Ll8JyjJ.jpeg',
+        'foto3': 'https://i.imgur.com/bfUXMfZ.jpeg',
+        'foto4': 'https://i.imgur.com/9FiW4Qm.jpeg'
+    },
+    'lucre': {
+        'foto1': 'https://i.imgur.com/5h24wYC.jpeg',
+        'foto2': '',
+        'foto3': 'https://i.imgur.com/DGmDXA8.jpeg',
+        'foto4': ''
     }
 };
 
