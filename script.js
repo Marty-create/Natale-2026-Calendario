@@ -89,9 +89,9 @@ const MAPPA_FOTO_AMICI = {
     },
     'lucre': {
         'foto1': 'https://i.imgur.com/5h24wYC.jpeg',
-        'foto2': '',
+        'foto2': 'https://i.imgur.com/6NKZxUr.jpeg?1',
         'foto3': 'https://i.imgur.com/DGmDXA8.jpeg',
-        'foto4': ''
+        'foto4': 'https://i.imgur.com/eDmP0ip.jpeg?1'
     }
 };
 
